@@ -1,4 +1,5 @@
-IEEE Women in Engineering – Presentations & Ideas
+# IEEE WOMEN IN ENGINEERING
+## Presentations & Ideas
 
 Welcome to my collection of presentations, ideas, and resources developed through my involvement in the IEEE Women in Engineering (WiE) Student Branch Affinity Group at the University of Thessaly.
 
